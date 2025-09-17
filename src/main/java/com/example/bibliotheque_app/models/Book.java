@@ -1,0 +1,67 @@
+package com.example.bibliotheque_app.models;
+
+
+public class Book {
+    private String id;
+    private String title;
+    private String author;
+    private String isbn;
+    private boolean available;
+
+    public Book(final String id, final String title, final String author, final String isbn) {
+        this.id = id;
+        this.title = title;
+        this.author = author;
+        this.isbn = isbn;
+        this.available = true;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(final String id) {
+        this.id = id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(final String title) {
+        this.title = title;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public void setAuthor(final String author) {
+        this.author = author;
+    }
+
+    public String getIsbn() {
+        return isbn;
+    }
+
+    public void setIsbn(final String isbn) {
+        this.isbn = isbn;
+    }
+
+    public boolean isAvailable() {
+        return available;
+    }
+
+    public void setAvailable(final boolean available) {
+        this.available = available;
+    }
+
+    @Override
+    public String toString() {
+        return "Book [id=" + id 
+            + ", title=" + title 
+            + ", author=" + author 
+            + ", isbn=" + isbn 
+            + ", available=" + available + "]";
+    }
+}
